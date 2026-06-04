@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+requests
+beautifulsoup4
+statsmodels
+linearmodels
+scikit-learn
+xgboost
+shap
+matplotlib
+seaborn
+jinja2
+jupyter
+pytest
+finance-datareader
